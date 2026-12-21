@@ -1,3 +1,3 @@
 # 555 Led Chaser 
 
-[3d view](/image)
+[3d view](./image.png)
